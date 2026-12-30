@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        APP_HOST = 'ubuntu@YOUR_APPLICATION_EC2_PUBLIC_IP'
+        APP_HOST = 'ubuntu@16.178.223.139'
         APP_DIR = '/opt/python-app'
     }
 
